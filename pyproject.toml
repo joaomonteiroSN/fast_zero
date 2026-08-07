@@ -2,14 +2,10 @@
 name = "fast-zero"
 version = "0.1.0"
 description = ""
-authors = [
-    {name = "João Monteiro",email = "joao.neto@esp.ce.gov.br"}
-]
+authors = [{ name = "João Monteiro", email = "joao.neto@esp.ce.gov.br" }]
 readme = "README.md"
 requires-python = ">=3.13, <4.0"
-dependencies = [
-    "fastapi[standart] (>=0.136.1,<0.137.0)"
-]
+dependencies = ["fastapi[standart] (>=0.136.1,<0.137.0)"]
 
 
 [build-system]
@@ -18,10 +14,10 @@ build-backend = "poetry.core.masonry.api"
 
 [dependency-groups]
 dev = [
-    "ruff (>=0.15.14,<0.16.0)",
-    "pytest (>=9.0.3,<10.0.0)",
-    "pytest-cov (>=7.1.0,<8.0.0)",
-    "taskipy (>=1.14.1,<2.0.0)"
+  "ruff (>=0.15.14,<0.16.0)",
+  "pytest (>=9.0.3,<10.0.0)",
+  "pytest-cov (>=7.1.0,<8.0.0)",
+  "taskipy (>=1.14.1,<2.0.0)",
 ]
 
 [tool.ruff]
@@ -38,7 +34,7 @@ quote-style = 'single'
 
 [tool.pytest.ini_options]
 pythonpath = "."
-addpts = '-p no:warnings'
+addopts = '-p no:warnings'
 
 [tool.taskipy.tasks]
 lint = 'ruff check'
