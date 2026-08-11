@@ -5,7 +5,7 @@ description = ""
 authors = [{ name = "João Monteiro", email = "joao.neto@esp.ce.gov.br" }]
 readme = "README.md"
 requires-python = ">=3.13, <4.0"
-dependencies = ["fastapi[standart] (>=0.136.1,<0.137.0)"]
+dependencies = ["fastapi[standard] (>=0.141.1,<0.142.0)", "pydantic[email] (>=2.13.4,<3.0.0)", "uvicorn (>=0.52.1,<0.53.0)"]
 
 
 [build-system]
@@ -44,3 +44,10 @@ run = 'fastapi dev fast_zero/app.py'
 pre_test = 'task lint'
 test = 'pytest -s -x --cov=fast_zero -vv'
 post_test = 'coverage html'
+
+[tool.poetry.group.dev.dependencies]
+taskipy = "^1.14.1"
+ruff = "^0.16.2"
+pytest = "^9.1.1"
+pytest-cov = "^7.1.0"
+
